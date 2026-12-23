@@ -19,7 +19,7 @@ variable "catalog_name" {
 
 variable "schemas" {
   type    = list(string)
-  default = ["bronze", "silver", "gold"]
+  default = ["bronze", "silver", "gold", "platinum"]
 }
 
 # One schema per layer, prefixed with the environment, e.g. dev_bronze or prod_gold
